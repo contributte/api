@@ -17,7 +17,7 @@
     }
   ],
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "nette/di": "^3.2.0",
     "nette/application": "^3.2.0",
     "nette/http": "^3.3.0",
