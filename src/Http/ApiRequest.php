@@ -46,7 +46,7 @@ class ApiRequest
 	 */
 	public function getQuery(): array
 	{
-		return $this->httpRequest->getQuery(); // @phpstan-ignore-line
+		return $this->httpRequest->getQuery();
 	}
 
 	/**
